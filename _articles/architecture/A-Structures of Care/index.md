@@ -38,7 +38,9 @@ The mistreatment of Ka’ Kutzal and its ecological value demonstrates the limit
 
 The proposal aligns the two needs through two main gestures. A regulatory circle, drawn fifty metres from the cenote’s edge, is first translated into a circular platform to define an area of wilded conservation; civic spaces are then organised around it. The part of the Costco that falls within the circle is reclaimed as a cenote conservation library, while timber-clad, thatch-roofed pavilions host a community centre, a kitchen, and workshops.
 
-{% 20261209 Structures of Care 12.webp, 20261209 Structures of Care 13.webp, 20261209 Structures of Care 14.webp, 20261209 Structures of Care 15.webp, 20261209 Structures of Care 16.webp, 20261209 Structures of Care 17.webp %}
+{% 20261209 Structures of Care 12.webp %}
+
+{% 20261209 Structures of Care 13.webp, 20261209 Structures of Care 14.webp, 20261209 Structures of Care 15.webp, 20261209 Structures of Care 16.webp, 20261209 Structures of Care 17.webp %}
 
 {% 20261209 Structures of Care 18.webp, 20261209 Structures of Care 19.webp, 20261209 Structures of Care 20.webp %}
 
