@@ -43,9 +43,9 @@
     <div class="hidden max-md:block relative z-40" id="mobile-title-block">
       <div class="flex items-start justify-between gap-8 pt-5 pb-3">
         <div class="min-w-0">
-          <h1 id="mobile-article-title" class="font-sabon text-[1.4rem] text-ink leading-[1.87rem]">{{ page.title }}</h1>
+          <h1 id="mobile-article-title" class="font-sabon text-[1.4rem] text-ink leading-[var(--t-title-leading)]">{{ page.title }}</h1>
           {% if page.subtitle %}
-          <h2 class="font-sabon text-[1.4rem] text-mist leading-[1.7rem] mt-[0.015rem]">{{ page.subtitle }}</h2>
+          <h2 class="font-sabon text-[1.4rem] text-mist leading-[var(--t-subtitle-leading)] mt-[0.015rem]">{{ page.subtitle }}</h2>
           {% endif %}
         </div>
         <a id="mobile-article-close" href="{{ category_url }}" class="shrink-0 mt-1 text-ink hover:opacity-70">
@@ -55,9 +55,9 @@
     </div>
 
     <!-- Title (desktop only): full sheet width, left edge -->
-    <h1 id="article-title" class="w-full mt-[0.5rem] font-sabon text-[1.66rem] text-ink leading-snug max-md:hidden">{{ page.title }}</h1>
+    <h1 id="article-title" class="w-full mt-[0.5rem] font-sabon text-[1.66rem] text-ink leading-[var(--t-title-leading)] max-md:hidden">{{ page.title }}</h1>
     {% if page.subtitle %}
-    <h2 id="article-subtitle" class="w-full font-sabon text-[1.66rem] text-mist leading-[1.25] mt-[0rem] max-md:hidden">{{ page.subtitle }}</h2>
+    <h2 id="article-subtitle" class="w-full font-sabon text-[1.66rem] text-mist leading-[var(--t-subtitle-leading)] mt-[0rem] max-md:hidden">{{ page.subtitle }}</h2>
     {% endif %}
 
     <!-- Hero: the article's first media block (moved here by the flatten script below), arranged
@@ -305,7 +305,7 @@
         if (counter && frame) {
           var mirror = document.createElement('div');
           // back on the text gutter (the wrap sits at the 15px media gutter, see main.css)
-          mirror.className = 'md:hidden font-sabon italic text-[1rem] text-ink leading-[1.4] whitespace-nowrap mb-[0.5625rem] ml-[calc(var(--spacing-edge)_-_var(--media-edge))]';
+          mirror.className = 'md:hidden font-sabon italic text-[1rem] text-ink leading-[1.4] whitespace-nowrap mb-[var(--t-counter-gap)] ml-[calc(var(--spacing-edge)_-_var(--media-edge))]';
           mirror.dataset.ssCounterFor = wrap.id;
           mirror.textContent = counter.textContent;
           wrap.insertBefore(mirror, frame);
@@ -500,7 +500,7 @@
             // 34rem measure (about 80 characters a line), centred in the column like the media
             // and left-aligned (ragged right) within it. Mobile paragraphs fill the column at
             // 14.5px on a 24px line (art.yale.edu's rhythm, about 43 characters a line).
-            clone.classList.add('font-grotesque', 'text-[0.9rem]', 'max-md:text-[0.90625rem]', 'leading-[1.8]', 'max-md:leading-6', 'md:w-[34rem]', 'md:self-center', 'pl-[0rem]', 'pr-[0rem]', 'max-md:pl-0', 'max-md:pr-0');
+            clone.classList.add('font-grotesque', 'text-[length:var(--t-body-size)]', 'leading-[var(--t-body-leading)]', 'md:w-[var(--t-body-width)]', 'md:self-center', 'pl-[0rem]', 'pr-[0rem]', 'max-md:pl-0', 'max-md:pr-0');
             // Consecutive paragraphs sit 1.25rem apart (gap 3.5 - 2.25)
             if (column.lastElementChild && column.lastElementChild.tagName === 'P') {
               clone.classList.add('mt-[-2.25rem]', 'max-md:mt-[-1.25rem]');

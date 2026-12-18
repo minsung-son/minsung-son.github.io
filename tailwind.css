@@ -21,7 +21,6 @@
     --text-base--line-height: calc(1.5 / 1);
     --font-weight-normal: 400;
     --leading-tight: 1.25;
-    --leading-snug: 1.375;
     --radius-md: 0.375rem;
     --ease-out: cubic-bezier(0, 0, 0.2, 1);
     --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
@@ -373,8 +372,8 @@
   .mb-\[-2rem\] {
     margin-bottom: -2rem;
   }
-  .mb-\[0\.5625rem\] {
-    margin-bottom: 0.5625rem;
+  .mb-\[var\(--t-counter-gap\)\] {
+    margin-bottom: var(--t-counter-gap);
   }
   .ml-4 {
     margin-left: calc(var(--spacing) * 4);
@@ -481,8 +480,8 @@
   .max-h-\[150cqw\] {
     max-height: 150cqw;
   }
-  .max-h-\[min\(26\.5625rem\,calc\(100svh_-_11\.875rem\)\)\] {
-    max-height: min(26.5625rem, calc(100svh - 11.875rem));
+  .max-h-\[min\(var\(--t-landing-h\)\,calc\(100svh_-_11\.875rem\)\)\] {
+    max-height: min(var(--t-landing-h), calc(100svh - 11.875rem));
   }
   .max-h-hero {
     max-height: var(--spacing-hero);
@@ -529,20 +528,20 @@
   .max-w-\[36rem\] {
     max-width: 36rem;
   }
-  .max-w-\[37\.1875rem\] {
-    max-width: 37.1875rem;
-  }
   .max-w-\[77vw\] {
     max-width: 77vw;
-  }
-  .max-w-\[min\(59\.0625rem\,calc\(100vw_-_6rem\)\)\] {
-    max-width: min(59.0625rem, calc(100vw - 6rem));
   }
   .max-w-\[min\(calc\(var\(--spacing-hero\)\*var\(--v-ar\,1\.7778\)\)\,100\%\)\] {
     max-width: min(calc(var(--spacing-hero) * var(--v-ar,1.7778)), 100%);
   }
   .max-w-\[min\(var\(--spacing-article-col\)\,calc\(var\(--spacing-article-col\)\*var\(--v-ar\,1\.7778\)\)\,100\%\)\] {
     max-width: min(var(--spacing-article-col), calc(var(--spacing-article-col) * var(--v-ar,1.7778)), 100%);
+  }
+  .max-w-\[min\(var\(--t-landing-w\)\,calc\(100vw_-_6rem\)\)\] {
+    max-width: min(var(--t-landing-w), calc(100vw - 6rem));
+  }
+  .max-w-\[var\(--t-about-width\)\] {
+    max-width: var(--t-about-width);
   }
   .max-w-full {
     max-width: 100%;
@@ -580,11 +579,11 @@
   .resize {
     resize: both;
   }
-  .grid-cols-3 {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
   .grid-cols-\[minmax\(max-content\,var\(--col-index\)\)_minmax\(0\,var\(--col-title\)\)_minmax\(max-content\,var\(--col-year\)\)_minmax\(0\,var\(--col-pub\)\)\] {
     grid-template-columns: minmax(max-content,var(--col-index)) minmax(0,var(--col-title)) minmax(max-content,var(--col-year)) minmax(0,var(--col-pub));
+  }
+  .grid-cols-\[repeat\(var\(--t-grid-cols\)\,minmax\(0\,1fr\)\)\] {
+    grid-template-columns: repeat(var(--t-grid-cols),minmax(0,1fr));
   }
   .grid-cols-subgrid {
     grid-template-columns: subgrid;
@@ -763,8 +762,11 @@
   .pt-\[10\.3125rem\] {
     padding-top: 10.3125rem;
   }
-  .pt-\[12rem\] {
-    padding-top: 12rem;
+  .pt-\[var\(--t-about-top\)\] {
+    padding-top: var(--t-about-top);
+  }
+  .pt-\[var\(--t-grid-top\)\] {
+    padding-top: var(--t-grid-top);
   }
   .pt-edge-top {
     padding-top: var(--spacing-edge-top);
@@ -839,9 +841,6 @@
     font-size: var(--text-xs);
     line-height: var(--tw-leading, var(--text-xs--line-height));
   }
-  .text-\[0\.9rem\] {
-    font-size: 0.9rem;
-  }
   .text-\[0\.8125rem\] {
     font-size: 0.8125rem;
   }
@@ -866,6 +865,9 @@
   .text-\[length\:var\(--list-th-text\)\] {
     font-size: var(--list-th-text);
   }
+  .text-\[length\:var\(--t-body-size\)\] {
+    font-size: var(--t-body-size);
+  }
   .text-nav {
     font-size: var(--text-nav);
   }
@@ -884,37 +886,29 @@
     --tw-leading: 1.6;
     line-height: 1.6;
   }
-  .leading-\[1\.7rem\] {
-    --tw-leading: 1.7rem;
-    line-height: 1.7rem;
-  }
-  .leading-\[1\.8\] {
-    --tw-leading: 1.8;
-    line-height: 1.8;
-  }
-  .leading-\[1\.25\] {
-    --tw-leading: 1.25;
-    line-height: 1.25;
-  }
   .leading-\[1\.46\] {
     --tw-leading: 1.46;
     line-height: 1.46;
-  }
-  .leading-\[1\.87rem\] {
-    --tw-leading: 1.87rem;
-    line-height: 1.87rem;
   }
   .leading-\[1\.725\] {
     --tw-leading: 1.725;
     line-height: 1.725;
   }
+  .leading-\[var\(--t-body-leading\)\] {
+    --tw-leading: var(--t-body-leading);
+    line-height: var(--t-body-leading);
+  }
+  .leading-\[var\(--t-subtitle-leading\)\] {
+    --tw-leading: var(--t-subtitle-leading);
+    line-height: var(--t-subtitle-leading);
+  }
+  .leading-\[var\(--t-title-leading\)\] {
+    --tw-leading: var(--t-title-leading);
+    line-height: var(--t-title-leading);
+  }
   .leading-none {
     --tw-leading: 1;
     line-height: 1;
-  }
-  .leading-snug {
-    --tw-leading: var(--leading-snug);
-    line-height: var(--leading-snug);
   }
   .leading-tight {
     --tw-leading: var(--leading-tight);
@@ -1311,9 +1305,6 @@
     .max-md\:pt-4 {
       padding-top: calc(var(--spacing) * 4);
     }
-    .max-md\:pt-16 {
-      padding-top: calc(var(--spacing) * 16);
-    }
     .max-md\:pt-\[7rem\] {
       padding-top: 7rem;
     }
@@ -1402,9 +1393,6 @@
     .md\:h-svh {
       height: 100svh;
     }
-    .md\:max-h-\[min\(32\.140625rem\,calc\(100svh_-_11\.875rem\)\)\] {
-      max-height: min(32.140625rem, calc(100svh - 11.875rem));
-    }
     .md\:max-h-article-col {
       max-height: var(--spacing-article-col);
     }
@@ -1417,8 +1405,8 @@
     .md\:w-\[23\.8rem\] {
       width: 23.8rem;
     }
-    .md\:w-\[34rem\] {
-      width: 34rem;
+    .md\:w-\[var\(--t-body-width\)\] {
+      width: var(--t-body-width);
     }
     .md\:shrink-0 {
       flex-shrink: 0;
@@ -1602,11 +1590,32 @@
     font-size: min(calc(11.464px + 0.3vw), 25.6px);
   }
 }
+:root {
+  --t-title-leading: 1.375;
+  --t-subtitle-leading: 1.25;
+  --t-body-size: 0.9rem;
+  --t-body-leading: 1.8;
+  --t-body-width: 34rem;
+  --t-landing-h: 32.140625rem;
+  --t-landing-w: 59.0625rem;
+  --t-about-width: 37.1875rem;
+  --t-about-top: 12rem;
+  --t-grid-top: 10.3125rem;
+}
 @media (width < 48rem) {
   :root {
     --spacing-hero: 26rem;
     --spacing-edge: 1.6875rem;
     --media-edge: 0.9375rem;
+    --t-title-leading: 1.87rem;
+    --t-subtitle-leading: 1.7rem;
+    --t-body-size: 0.90625rem;
+    --t-body-leading: 1.5rem;
+    --t-landing-h: 26.5625rem;
+    --t-about-top: 4rem;
+    --t-grid-top: 7rem;
+    --t-counter-gap: 0.5625rem;
+    --t-grid-cols: 3;
   }
   #article-hero > .article-img-wrap, #article-hero > .article-video-wrap, #article-column > .article-img-wrap, #article-column > .article-video-wrap {
     align-self: flex-start;

@@ -63,6 +63,26 @@
   }
 }
 
+/* Named layout values (desktop; the mobile block below overrides some of them): each is used
+   through var() in the layouts, so one line here changes that measurement everywhere */
+:root {
+  /* Article title and subtitle line heights */
+  --t-title-leading: 1.375;
+  --t-subtitle-leading: 1.25;
+  /* Article body text: size, line height, measure (paragraph width) */
+  --t-body-size: 0.9rem;
+  --t-body-leading: 1.8;
+  --t-body-width: 34rem;
+  /* Landing image: maximum height and width */
+  --t-landing-h: 32.140625rem;
+  --t-landing-w: 59.0625rem;
+  /* About: column width and space above the first section */
+  --t-about-width: 37.1875rem;
+  --t-about-top: 12rem;
+  /* Work grid: space above the first row */
+  --t-grid-top: 10.3125rem;
+}
+
 /* Mobile: LEVEL3 media height cap (hero and non-hero media alike); page gutter 27px
    (1.6875rem, 3px less than the desktop value of the token) */
 @media (width < 48rem) {
@@ -72,6 +92,17 @@
     /* Mobile media gutter: every image, slideshow and embed sits 15px from the screen edges,
        independent of the text gutter above */
     --media-edge: 0.9375rem;
+    /* Mobile values of the named layout values above, plus two mobile-only ones:
+       the gap under the slideshow counter and the number of Work grid columns */
+    --t-title-leading: 1.87rem;
+    --t-subtitle-leading: 1.7rem;
+    --t-body-size: 0.90625rem;
+    --t-body-leading: 1.5rem;
+    --t-landing-h: 26.5625rem;
+    --t-about-top: 4rem;
+    --t-grid-top: 7rem;
+    --t-counter-gap: 0.5625rem;
+    --t-grid-cols: 3;
   }
 }
 
